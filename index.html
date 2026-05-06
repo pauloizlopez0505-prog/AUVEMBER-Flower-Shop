@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auvember Flower Shop</title>
+
+<style>
+:root {
+  --white: #ffffff;
+  --pink: #ff6b81;
+  --light-pink: #ffe6ea;
+  --text: #333;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--white);
+  color: var(--text);
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  width: 100%;
+  background: white;
+  border-bottom: 1px solid #eee;
+  padding: 15px 0;
+  text-align: center;
+  z-index: 1000;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: bold;
+}
+
+/* SECTION */
+section {
+  padding: 100px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.8rem;
+}
+
+h2 {
+  color: var(--pink);
+}
+
+p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* HERO */
+.hero {
+  background: var(--light-pink);
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--pink);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* SCROLLING FLOWERS */
+.scroller {
+  overflow: hidden;
+  width: 100%;
+  margin-top: 40px;
+}
+
+.scroller-track {
+  display: flex;
+  gap: 20px;
+  animation: scroll 20s linear infinite;
+}
+
+.scroller img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 20px;
+  width: 260px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* CONTACT */
+.contact-box {
+  background: var(--light-pink);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  h1 { font-size: 2rem; }
+  .card { width: 90%; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home">Home</a>
+  <a href="#flowers">Flowers</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1>Auvember Flower Shop</h1>
+  <p>Beautiful flowers that turn moments into memories</p>
+  <a href="#contact" class="btn">Order Now</a>
+
+  <p style="margin-top:20px;">
+    🌸 Fresh daily • 🎁 Perfect gifts • 💖 Loved by customers
+  </p>
+
+  <!-- SCROLLING FLOWERS -->
+  <div class="scroller">
+    <div class="scroller-track">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946">
+      <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946">
+      <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551">
+    </div>
+  </div>
+</section>
+
+<!-- FLOWERS -->
+<section id="flowers">
+  <h2>Our Flowers</h2>
+  <p>Carefully arranged bouquets designed to impress and delight</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>🌹 Rose Collection</h3>
+      <p>Romantic and timeless classics</p>
+    </div>
+
+    <div class="card">
+      <h3>🌷 Tulip Mix</h3>
+      <p>Bright and cheerful arrangements</p>
+    </div>
+
+    <div class="card">
+      <h3>🌻 Sunflower Set</h3>
+      <p>Bold and vibrant bouquets</p>
+    </div>
+  </div>
+
+  <p style="margin-top:30px;">
+    ✨ Designed to impress • 💐 Perfect for every occasion • 🚚 Fast delivery available
+  </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>Why Choose Auvember?</h2>
+  <p>
+    We don’t just sell flowers—we create experiences. Every bouquet is crafted
+    to bring joy, emotion, and beauty into your life.
+  </p>
+
+  <p style="margin-top:20px;">
+    💖 Trusted by customers • 🌸 Fresh quality guaranteed • 🎯 Made with care
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Order Your Flowers Today</h2>
+
+  <div class="contact-box">
+    <p><strong>Phone:</strong> 0912 345 6789</p>
+    <p><strong>Location:</strong> Your City</p>
+
+    <a href="tel:09123456789" class="btn">Call Now</a>
+  </div>
+
+  <p style="margin-top:20px;">
+    ⚡ Fast response • 🌸 Same-day availability • 💬 Easy ordering
+  </p>
+</section>
+
+</body>
+</html>
